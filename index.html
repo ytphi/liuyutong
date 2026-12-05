@@ -55,6 +55,24 @@
 
         <article class="card">
           <div class="card-media">
+            <img src="assets/img/chair-push-v2c.gif" alt="Simulated Unitree G1 pushing a rolling office chair up to a table in MuJoCo" loading="lazy" width="640" height="360">
+          </div>
+          <div class="card-body">
+            <h3>G1 Chair Push: Learning a Classroom Skill from Motion Capture</h3>
+            <p>Teaching a humanoid an everyday classroom chore: walk a rolling office chair up to a table and stop. Chair-push recordings from our Qualisys motion-capture studio are retargeted to the G1, and a reinforcement-learning policy is trained in MuJoCo (mjlab) on NRP GPUs. The latest policy brings the chair to the table in about 95% of simulated episodes.</p>
+            <ul class="card-points">
+              <li>Rewards built from our own mocap fixed the first policy's crouched, hip-rotated posture while keeping success near 97%</li>
+              <li>Gait measured against human mocap and Unitree's G1 defaults: swing time up from 0.10 s to 0.24 s, stride from 0.20 m to 0.31 m, and double support down from 51% to 21%, with the chair tilting about 10°</li>
+              <li>First real-robot session on the G1: AprilTag perception and a phase planner walked it to the chair and brought both palms within 5–10 cm of the grip points. Making firm hand–chair contact is the next step</li>
+            </ul>
+            <div class="card-tags">
+              <span>Robot Learning</span><span>Motion Capture</span><span>Simulation</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
             <iframe src="https://www.youtube.com/embed/hs-tSX8WWxQ" title="SB01 Demo" allowfullscreen loading="lazy"></iframe>
           </div>
           <div class="card-body">
