@@ -56,18 +56,22 @@
 
         <article class="card">
           <div class="card-media">
-            <img src="assets/img/chair-push-v2c.gif" alt="Simulated Unitree G1 pushing a rolling office chair up to a table in MuJoCo" loading="lazy" width="640" height="360">
+            <iframe src="https://www.youtube.com/embed/1KYpl8PSSYE" title="G1 Chair Push: from motion capture and simulation to the first real push" allowfullscreen loading="lazy"></iframe>
           </div>
           <div class="card-body">
-            <h3>G1 Chair Push: Learning a Classroom Skill from Motion Capture</h3>
-            <p>Teaching a humanoid an everyday classroom chore: walk a rolling office chair up to a table and stop. Chair-push recordings from our Qualisys motion-capture studio are retargeted to the G1, and a reinforcement-learning policy is trained in MuJoCo (mjlab) on NRP GPUs. The latest policy brings the chair to the table in about 95% of simulated episodes.</p>
+            <h3>G1 Chair Push: Learning a Contact Skill from Motion Capture</h3>
+            <p>Teaching a humanoid an everyday classroom chore: push a rolling office chair up to a table. Chair-push recordings from our Qualisys motion-capture studio are retargeted to the G1, and a reinforcement-learning policy is trained in MuJoCo (mjlab) on NRP GPUs with a chair model built from my own measurements. By version ten, it pushed the chair to the table in about 99% of simulated trials.</p>
             <ul class="card-points">
-              <li>Rewards built from our own mocap fixed the first policy's crouched, hip-rotated posture while keeping success near 97%</li>
-              <li>Gait measured against human mocap and Unitree's G1 defaults: swing time up from 0.10 s to 0.24 s, stride from 0.20 m to 0.31 m, and double support down from 51% to 21%, with the chair tilting about 10°</li>
-              <li>First real-robot session on the G1: AprilTag perception and a phase planner walked it to the chair and brought both palms within 5–10 cm of the grip points. Making firm hand–chair contact is the next step</li>
+              <li>Sim-to-real gap traced to a few millimeters of object model: the simulated backrest was 15 mm thick with sharp corners, the real one is 5 mm and rounded, so the hands slid off. The robot failed more than 40 times on hardware</li>
+              <li>With the hands fixed to the backrest to separate contact from locomotion, the G1 pushed the real chair on the first try, with smooth, human-like steps learned from mocap</li>
+              <li>Next: track a commanded chair velocity (turning, backing up, stopping on command), measure how much object-model error a policy tolerates, and add a safety filter that keeps the hands on the backrest</li>
             </ul>
             <div class="card-tags">
-              <span>Robot Learning</span><span>Motion Capture</span><span>Simulation</span>
+              <span>Robot Learning</span><span>Motion Capture</span><span>Sim-to-Real</span>
+            </div>
+            <div class="card-links">
+              <a href="https://youtu.be/1KYpl8PSSYE" target="_blank" rel="noopener">Watch video</a>
+              <a href="https://github.com/ytphi/ist5930-g1-chair-push" target="_blank" rel="noopener">GitHub</a>
             </div>
           </div>
         </article>
@@ -180,6 +184,11 @@
   <section class="bordered" id="publications">
     <div class="wrap">
       <h2 class="section-title">Publications</h2>
+      <div class="pub">
+        <h3>Design and Empirical Evaluation of a Lightweight, Grammar-Constrained Voice Control System for Quadruped Robots</h3>
+        <p class="venue">RoboticCC 2027 — accepted, to appear</p>
+        <p class="authors">Mark Aniel Calip†, Shraddha Paithankar†, Yutong Liu, Qingquan Sun* — California State University, San Bernardino · † equal contribution, * corresponding author</p>
+      </div>
       <div class="pub">
         <h3>Integrating Large Language Models into Robotic Autonomy: A Review of Motion, Voice, and Training Pipelines</h3>
         <p class="venue">AI (MDPI), Vol. 6, Issue 7, Article 158 — July 2025</p>
